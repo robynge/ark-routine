@@ -1,0 +1,46 @@
+date,fund,company,ticker,cusip,shares,market value ($),weight (%)
+12/01/2026,PRNT,DENTSPLY SIRONA INC,XRAY UW,24906P109,"321,889","$2,971,035.47",5.91%
+12/01/2026,PRNT,AUTODESK INC,ADSK,052769106,"11,521","$2,783,012.76",5.53%
+12/01/2026,PRNT,DASSAULT SYSTEMES SE,DSY FP,BM8H5Y5,"106,696","$2,586,281.12",5.14%
+12/01/2026,PRNT,PTC INC,PTC,69370C100,"12,904","$2,535,894.08",5.04%
+12/01/2026,PRNT,STRAUMANN HOLDING AG-REG,STMN SE,BQ7ZV06,"19,011","$2,526,513.88",5.02%
+12/01/2026,PRNT,SIEMENS AG-REG,SIE,5727973,"9,079","$2,499,160.92",4.97%
+12/01/2026,PRNT,XOMETRY INC-A,XMTR,98423F109,"21,144","$2,424,793.92",4.82%
+12/01/2026,PRNT,SYNOPSYS INC,SNPS,871607107,"5,631","$2,406,633.09",4.78%
+12/01/2026,PRNT,TITOMIC LTD,TTT,BYZ03N6,"24,881,784","$2,220,501.10",4.41%
+12/01/2026,PRNT,HP INC,HPQ,40434L105,"70,673","$2,166,834.18",4.31%
+12/01/2026,PRNT,NIKON CORP,7731,6642321,"190,582","$1,850,351.26",3.68%
+12/01/2026,PRNT,NANO DIMENSION LTD - ADR,NNDM,63008G203,"1,491,143","$1,759,548.74",3.50%
+12/01/2026,PRNT,RENISHAW PLC,RSW,0732358,"29,135","$1,759,034.13",3.50%
+12/01/2026,PRNT,STRATASYS LTD,SSYS,M85548101,"307,719","$1,686,300.12",3.35%
+12/01/2026,PRNT,MATERIALISE NV-ADR,MTLS,57667T100,"264,425","$1,660,589.00",3.30%
+12/01/2026,PRNT,PROTO LABS INC,PRLB,743713109,"24,838","$1,585,657.92",3.15%
+12/01/2026,PRNT,BICO GROUP AB,BICO,BKMFJ94,"871,458","$1,440,279.58",2.86%
+12/01/2026,PRNT,VELO3D INC,VELO,92259N302,"316,476","$1,145,643.12",2.28%
+12/01/2026,PRNT,3D SYSTEMS CORP,DDD,88554D205,"754,698","$1,116,953.04",2.22%
+12/01/2026,PRNT,L3HARRIS TECHNOLOGIES INC,LHX,502431109,"4,153","$1,110,553.73",2.21%
+12/01/2026,PRNT,GENERAL ELECTRIC,GE,369604301,"3,262","$1,082,005.40",2.15%
+12/01/2026,PRNT,LINCOLN ELECTRIC HOLDINGS,LECO,533900106,"3,952","$1,034,001.28",2.06%
+12/01/2026,PRNT,ALIGN TECHNOLOGY INC,ALGN,016255101,"6,216","$1,005,127.20",2.00%
+12/01/2026,PRNT,MOOG INC-CLASS A,MOG/A,615394202,"2,758","$940,864.12",1.87%
+12/01/2026,PRNT,MICHELIN (CGDE),ML,BPBPJ01,"27,502","$932,458.91",1.85%
+12/01/2026,PRNT,HEXAGON AB-B SHS,HEXAB S,BNZFHC1,"87,391","$921,164.78",1.83%
+12/01/2026,PRNT,AMETEK INC,AME,031100100,"3,722","$878,726.98",1.75%
+12/01/2026,PRNT,OC OERLIKON CORP AG-REG,OERL,4612757,"142,785","$848,647.85",1.69%
+12/01/2026,PRNT,GOLDMAN FS TRSY OBLIG INST 468,,X9USDGSFT,"740,710","$740,709.62",1.47%
+12/01/2026,PRNT,KAISER ALUMINUM CORP,KALU,483007704,"6,956","$686,974.56",1.37%
+12/01/2026,PRNT,3M CO,MMM,88579Y101,469,"$89,128.76",0.18%
+12/01/2026,PRNT,AVIENT CORP,AVNT,05368V106,"2,010","$91,756.50",0.18%
+12/01/2026,PRNT,TORAY INDUSTRIES INC,3402,6897143,"9,838","$89,475.59",0.18%
+12/01/2026,PRNT,HENKEL AG & CO KGAA VOR-PREF,HEN3,5076705,902,"$86,750.03",0.17%
+12/01/2026,PRNT,ARKEMA,AKE,B0Z5YZ2,"1,247","$73,565.32",0.15%
+12/01/2026,PRNT,ATI INC,ATI,01741R102,408,"$75,953.28",0.15%
+12/01/2026,PRNT,EVONIK INDUSTRIES AG,EVK,B5ZQ9D3,"3,293","$66,846.39",0.13%
+12/01/2026,PRNT,SANDVIK AB,SAND,B1VQ252,"2,067","$67,761.61",0.13%
+12/01/2026,PRNT,SGL CARBON SE,SGL,4818351,"13,189","$64,456.33",0.13%
+12/01/2026,PRNT,JABIL INC,JBL,466313103,255,"$62,714.70",0.12%
+12/01/2026,PRNT,MATERION CORP,MTRN,576690101,314,"$61,986.74",0.12%
+12/01/2026,PRNT,KENNAMETAL INC,KMT,489170100,"2,347","$54,262.64",0.11%
+12/01/2026,PRNT,VOESTALPINE AG,VOE,4943402,"1,466","$54,188.74",0.11%
+12/01/2026,PRNT,CARPENTER TECHNOLOGY,CRS,144285103,192,"$52,659.84",0.10%
+"Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs’ portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above or below the ARK ETF’s net asset value (""NAV"") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured – No Bank Guarantee – May Lose ValueAll statements made regarding companies, securities or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.© 2026. ARK ETF Trust. No part of this material may be reproduced in any form, or referred to in any other publication, without written permission."
