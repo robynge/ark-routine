@@ -57,6 +57,7 @@ cents survive on 11-digit market values.
 Per-fund first dates: ARKW 2014-10-23; ARKK / ARKG / ARKQ 2014-10-30;
 ARKF 2019-02-07; ARKX 2021-03-30; PRNT / IZRL 2021-05-06; ARKB / ARKD / ARKT
 and the three venture funds 2026-04-29; ARKY 2026-08-20; ARKI / ARKE 2026-08-26.
+ARKB ends 2026-12-15: the fund left ARK and trades as the 21Shares Bitcoin ETF (TBIT).
 
 ## Bloomberg backfill (2026-08-24)
 

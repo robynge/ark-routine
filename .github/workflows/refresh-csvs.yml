@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download 17 ARK ETF CSVs
+      - name: Download 16 ARK fund CSVs
         run: |
           set -e
           DATE=$(TZ=America/New_York date +%Y-%m-%d)
@@ -23,8 +23,7 @@ jobs:
             [ARKG]="ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv"
             [ARKQ]="ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv"
             [ARKW]="ARK_NEXT_GENERATION_TECHNOLOGY_ETF_ARKW_HOLDINGS.csv"
-            [ARKB]="ARK_21SHARES_BITCOIN_ETF_ARKB_HOLDINGS.csv"
-            [ARKVX]="ARK_VENTURE_FUND_ARKVX_HOLDINGS.csv"
+            [ARKVX]="ARK_VENTURE_%26_INNOVATION_FUND_ARKVX_HOLDINGS.csv"
             [ARKX]="ARK_SPACE_%26_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv"
             [ARKF]="ARK_BLOCKCHAIN_%26_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv"
             [IZRL]="ARK_ISRAEL_INNOVATIVE_TECHNOLOGY_ETF_IZRL_HOLDINGS.csv"
@@ -33,8 +32,8 @@ jobs:
             [ARKI]="ARK_DIET_Q2_BUFFER_ETF_ARKI_HOLDINGS.csv"
             [ARKE]="ARK_DIET_Q3_BUFFER_ETF_ARKE_HOLDINGS.csv"
             [ARKT]="ARK_DIET_Q4_BUFFER_ETF_ARKT_HOLDINGS.csv"
-            [ARKUX]="ARK_VENTURE_FUND_ARKUX_HOLDINGS.csv"
-            [ARKSX]="ARK_VENTURE_FUND_ARKSX_HOLDINGS.csv"
+            [ARKUX]="ARK_VENTURE_%26_INNOVATION_FUND_ARKUX_HOLDINGS.csv"
+            [ARKSX]="ARK_VENTURE_%26_INNOVATION_FUND_ARKSX_HOLDINGS.csv"
             [ARKY]="ARK_ACTIVE_AUTOCALLABLE_INCOME_ETF_ARKY_HOLDINGS.csv"
           )
           for ETF in "${!URLS[@]}"; do
