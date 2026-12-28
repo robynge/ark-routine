@@ -1,0 +1,46 @@
+date,fund,company,ticker,cusip,shares,market value ($),weight (%)
+12/28/2026,ARKK,TESLA INC,TSLA,88160R101,"1,673,870","$658,701,322.40",11.57%
+12/28/2026,ARKK,SPACE EXPLORATION TECH CORP,SPCX,84615Q103,"3,570,438","$553,953,455.70",9.73%
+12/28/2026,ARKK,TEMPUS AI INC-CL A,TEM,88023B103,"4,569,578","$304,196,807.46",5.34%
+12/28/2026,ARKK,OPENAI GROUP PBC SERIES C,,PPOPENAIC,"254,476","$252,456,045.85",4.43%
+12/28/2026,ARKK,ANTHROPIC PBC-CL A,ANT,03703U107,"1,571,804","$246,851,818.20",4.34%
+12/28/2026,ARKK,CIRCLE INTERNET GROUP INC,CRCL,172573107,"4,262,805","$204,230,987.55",3.59%
+12/28/2026,ARKK,TWIST BIOSCIENCE CORP,TWST,90184D100,"1,593,341","$194,594,736.33",3.42%
+12/28/2026,ARKK,COINBASE GLOBAL INC -CLASS A,COIN,19260Q107,"1,817,181","$184,843,651.32",3.25%
+12/28/2026,ARKK,SHOPIFY INC - CLASS A,SHOP,82509L107,"948,277","$170,680,377.23",3.00%
+12/28/2026,ARKK,CEREBRAS SYSTEMS INC - A,CBRS,15675D103,"1,287,989","$169,125,835.59",2.97%
+12/28/2026,ARKK,PALANTIR TECHNOLOGIES INC-A,PLTR,69608A108,"782,833","$162,954,517.28",2.86%
+12/28/2026,ARKK,COREWEAVE INC-CL A,CRWV,21873S108,"2,773,738","$158,241,752.90",2.78%
+12/28/2026,ARKK,10X GENOMICS INC-CLASS A,TXG,88025U109,"2,230,524","$157,965,709.68",2.77%
+12/28/2026,ARKK,ROBINHOOD MARKETS INC - A,HOOD,770700102,"1,975,734","$151,420,253.76",2.66%
+12/28/2026,ARKK,ADVANCED MICRO DEVICES,AMD,007903107,"299,415","$144,048,556.50",2.53%
+12/28/2026,ARKK,BLOCK INC,XYZ,852234103,"1,911,504","$142,120,322.40",2.50%
+12/28/2026,ARKK,CRISPR THERAPEUTICS AG,CRSP,H17182108,"3,470,535","$139,550,212.35",2.45%
+12/28/2026,ARKK,AMAZON.COM INC,AMZN,023135106,"465,757","$127,715,226.97",2.24%
+12/28/2026,ARKK,META PLATFORMS INC-CLASS A,META,30303M102,"157,816","$116,293,032.24",2.04%
+12/28/2026,ARKK,INTELLIA THERAPEUTICS INC,NTLA,45826J105,"11,730,116","$111,670,704.32",1.96%
+12/28/2026,ARKK,KALSHI INC.,,PPKALSHIC,"90,024","$95,999,805.72",1.69%
+12/28/2026,ARKK,BEAM THERAPEUTICS INC,BEAM,07373V105,"3,674,382","$95,827,882.56",1.68%
+12/28/2026,ARKK,ROCKET LAB CORP,RKLB,773121108,"1,618,088","$91,324,886.72",1.60%
+12/28/2026,ARKK,BULLISH,BLSH,G16910120,"3,327,807","$87,188,543.40",1.53%
+12/28/2026,ARKK,ALPHABET INC-CL C,GOOG,02079K107,"237,204","$68,599,396.80",1.21%
+12/28/2026,ARKK,TAIWAN SEMICONDUCTOR-SP ADR,TSM,874039100,"195,518","$68,061,770.98",1.20%
+12/28/2026,ARKK,BITMINE IMMERSION TECHNOLOGI,BMNR,09175A206,"4,920,446","$67,410,110.20",1.18%
+12/28/2026,ARKK,BWX TECHNOLOGIES INC,BWXT,05605H100,"476,700","$67,238,535.00",1.18%
+12/28/2026,ARKK,CLOUDFLARE INC - CLASS A,NET,18915M107,"167,892","$66,639,692.64",1.17%
+12/28/2026,ARKK,KRATOS DEFENSE & SECURITY,KTOS,50077B207,"1,901,310","$63,893,522.55",1.12%
+12/28/2026,ARKK,NVIDIA CORP,NVDA,67066G104,"445,328","$63,160,870.24",1.11%
+12/28/2026,ARKK,VERACYTE INC,VCYT,92337F107,"1,791,757","$62,281,473.32",1.09%
+12/28/2026,ARKK,NATERA INC,NTRA,632307104,"192,436","$60,403,736.04",1.06%
+12/28/2026,ARKK,X-ENERGY INC,XE,98386P102,"5,606,168","$60,266,306.00",1.06%
+12/28/2026,ARKK,ARCHER AVIATION INC-A,ACHR,03945R102,"19,272,528","$57,624,858.72",1.01%
+12/28/2026,ARKK,GENEDX HOLDINGS CORP,WGS,81663L200,"1,028,544","$55,685,372.16",0.98%
+12/28/2026,ARKK,ABSCI CORP,ABSI,00091E109,"6,298,883","$53,792,460.82",0.94%
+12/28/2026,ARKK,RECURSION PHARMACEUTICALS-A,RXRX,75629V104,"17,354,091","$51,021,027.54",0.90%
+12/28/2026,ARKK,ARK ACTIVE AUTOCALL INC ETF,ARKY,00214Q724,"2,550,253","$47,638,726.04",0.84%
+12/28/2026,ARKK,SOFI TECHNOLOGIES INC,SOFI,83406F102,"2,451,235","$32,748,499.60",0.58%
+12/28/2026,ARKK,PACIFIC BIOSCIENCES OF CALIF,PACB,69404D108,"7,246,264","$12,173,723.52",0.21%
+12/28/2026,ARKK,CERUS CORP,CERS,157085101,"4,420,660","$10,874,823.60",0.19%
+12/28/2026,ARKK,BRERA HOLDINGS PLC WTS,,BREADUMMY,"431,626","$310,770.50",0.01%
+12/28/2026,ARKK,GOLDMAN FS TRSY OBLIG INST 468,,X9USDGSFT,"853,646","$853,646.29",0.01%
+"Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs’ portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above, or below the ARK ETF’s net asset value (""NAV"") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions, and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured – No Bank Guarantee – May Lose ValueAll statements made regarding companies, securities, or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.© 2026. ARK ETF Trust. No part of this material may be reproduced in any form or referred to in any other publication without written permission."
